@@ -1,5 +1,42 @@
 [
   {
+    "id": "c8d2dd0c0a55d5178439a081c96ca3ff",
+    "distribution": "graalvm",
+    "version": {
+      "components": [
+        25,
+        0,
+        5,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        25,
+        6,
+        5,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "windows",
+    "package_type": "jdk",
+    "archive_type": "zip",
+    "download_url": "https://gds.oracle.com/api/20220101/artifacts/128B9E4A08A1452080CAA2083BEF37A9/content",
+    "checksum": "df911e6099eed9242d305f7ca31ec7f14ed9168f313c4953523b4e73a63c86f0",
+    "checksum_type": "sha256",
+    "size": 360323948,
+    "lib_c_type": "c_std_lib",
+    "javafx_bundled": false,
+    "term_of_support": "sts",
+    "release_status": "ga",
+    "latest_build_available": true
+  },
+  {
     "id": "e26173615582fe04a442e328d4383272",
     "distribution": "graalvm",
     "version": {
@@ -34,7 +71,7 @@
     "javafx_bundled": false,
     "term_of_support": "sts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "dbd14e8a7ebbccb031b1319ad9884473",
@@ -253,7 +290,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "11d67e35523898ca4803ef52372e2914",

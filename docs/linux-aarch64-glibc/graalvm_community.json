@@ -1,5 +1,42 @@
 [
   {
+    "id": "982b74068dc162bd82f2f87743b8759e",
+    "distribution": "graalvm_community",
+    "version": {
+      "components": [
+        25,
+        0,
+        5,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        25,
+        6,
+        5,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "aarch64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://gds.oracle.com/api/20220101/artifacts/69F41A0F71304D75860008D04AFEDA79/content",
+    "checksum": "d8e6edf0009bb5d70c6a670eb030d36aa804795427306434c0f7f63c01435307",
+    "checksum_type": "sha256",
+    "size": 307558419,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "sts",
+    "release_status": "ga",
+    "latest_build_available": true
+  },
+  {
     "id": "0313767dcf77549275ef4b024beb4460",
     "distribution": "graalvm_community",
     "version": {
@@ -34,7 +71,7 @@
     "javafx_bundled": false,
     "term_of_support": "sts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "268b340427e2b6fe9f709c13693e49c4",

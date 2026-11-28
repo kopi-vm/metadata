@@ -258,7 +258,7 @@
     "javafx_bundled": false,
     "term_of_support": "sts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "173096047358d407f651ad159598f88e",
@@ -295,7 +295,7 @@
     "javafx_bundled": true,
     "term_of_support": "sts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "4cefa89a2ab64d38fc0995b47e088bf7",
@@ -332,7 +332,7 @@
     "javafx_bundled": false,
     "term_of_support": "sts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "71b93478eb1376d1fae81969b0efc2ab",
@@ -406,7 +406,7 @@
     "javafx_bundled": false,
     "term_of_support": "sts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "c3ee11c795a9cbd923528e8f6795744f",
@@ -443,7 +443,7 @@
     "javafx_bundled": true,
     "term_of_support": "sts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "70f5613a3817e22f12a75a7df2dea9be",
@@ -1721,7 +1721,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "5c346d6a9414a9c7cd3730b1e380cd48",
@@ -1981,7 +1981,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "9ee5b670bb5b9d28dd8f2b831eedff7f",
@@ -2055,7 +2055,7 @@
     "javafx_bundled": true,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "c5ffdc2bfa7126870b5e7301994cf313",
@@ -2092,7 +2092,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "fc2f274206b13ccb3ce148bf39942099",
@@ -2129,7 +2129,7 @@
     "javafx_bundled": true,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "84e233e42051f0ba84f92c4a06ceac01",
@@ -6069,7 +6069,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "2b6a0b79b9a9fec38c4431ae8d10e2b4",
@@ -6106,7 +6106,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "5216ca44503366fae77b81ad59a73e45",
@@ -12060,6 +12060,78 @@
     "latest_build_available": true
   },
   {
+    "id": "2a2936d34f7525425168c84f90c4f2fb",
+    "distribution": "zulu",
+    "version": {
+      "components": [
+        17,
+        0,
+        21,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        17,
+        70,
+        201
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jdk17.0.21.1-c2-linux_aarch32hf.tar.gz",
+    "checksum": null,
+    "checksum_type": null,
+    "size": 183849599,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
+    "id": "2bb1912461b43a2a3db9d5ed02b9929f",
+    "distribution": "zulu",
+    "version": {
+      "components": [
+        17,
+        0,
+        21,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        17,
+        70,
+        201
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jre",
+    "archive_type": "targz",
+    "download_url": "https://cdn.azul.com/zulu/bin/zulu17.70.201-ca-jre17.0.21.1-c2-linux_aarch32hf.tar.gz",
+    "checksum": null,
+    "checksum_type": null,
+    "size": 36998026,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
     "id": "2c0ff7b7301931ab4ac7ee997bf454d0",
     "distribution": "zulu",
     "version": {
@@ -12243,7 +12315,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "0d0255f1bcee5587125e404b5c6a9df0",
@@ -12317,7 +12389,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "4140bf5b93b15bd3a0c4bd50f03d4999",
@@ -12354,7 +12426,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "7a9e036d60ac958440b757431bb7a36f",
@@ -12391,7 +12463,7 @@
     "javafx_bundled": true,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "c49818b8f5e5b4dbfc544e2284e0ca64",
@@ -12428,7 +12500,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "cf5b0c15bb958d03a87691474fe36456",
@@ -12502,7 +12574,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "ecfb84a84cf4f17093f063d7aab32701",
@@ -25989,6 +26061,78 @@
     "latest_build_available": true
   },
   {
+    "id": "0ff8f1bf9c7bb09b06c2e140935f8a35",
+    "distribution": "zulu",
+    "version": {
+      "components": [
+        11,
+        0,
+        33,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        11,
+        92,
+        201
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://cdn.azul.com/zulu/bin/zulu11.92.201-ca-jdk11.0.33.1-linux_aarch32hf.tar.gz",
+    "checksum": null,
+    "checksum_type": null,
+    "size": 177787362,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
+    "id": "2ac7c087dc6d91753d4fabb319250e2e",
+    "distribution": "zulu",
+    "version": {
+      "components": [
+        11,
+        0,
+        33,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        11,
+        92,
+        201
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://cdn.azul.com/zulu/bin/zulu11.92.201-ca-jdk11.0.33.1-linux_aarch32sf.tar.gz",
+    "checksum": null,
+    "checksum_type": null,
+    "size": 178267994,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
     "id": "313306ea3dcd0c9381e25a6604aa26da",
     "distribution": "zulu",
     "version": {
@@ -26246,7 +26390,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "2131f755149bbe1acdbbfe91781a79b3",
@@ -26283,7 +26427,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "33d2d5acfee00908d1000f4193d0ea5d",
@@ -26357,7 +26501,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "86a55a0d9f20f88d652bf1db395bfdfa",
@@ -26431,7 +26575,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "ef97a7847f870fcc18a17c2633c2d333",
@@ -26468,7 +26612,7 @@
     "javafx_bundled": true,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "6fba12b8e3daaf12d75b676310065c36",
@@ -39028,6 +39172,78 @@
     "latest_build_available": true
   },
   {
+    "id": "52afe65dce346ef434e49bda350158d5",
+    "distribution": "zulu",
+    "version": {
+      "components": [
+        8,
+        0,
+        514
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        8,
+        98,
+        0,
+        201
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://cdn.azul.com/zulu/bin/zulu8.98.0.201-ca-jdk8.0.514-linux_aarch32sf.tar.gz",
+    "checksum": null,
+    "checksum_type": null,
+    "size": 114945681,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
+    "id": "5d2bed73d95c6919761070c09465c3b4",
+    "distribution": "zulu",
+    "version": {
+      "components": [
+        8,
+        0,
+        514
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        8,
+        98,
+        0,
+        201
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://cdn.azul.com/zulu/bin/zulu8.98.0.201-ca-jdk8.0.514-linux_aarch32hf.tar.gz",
+    "checksum": null,
+    "checksum_type": null,
+    "size": 114636257,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
     "id": "8a976fd95c95271f6bf638785e8d12a5",
     "distribution": "zulu",
     "version": {
@@ -39211,7 +39427,7 @@
     "javafx_bundled": true,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "2020028eea42365b9f5c862fb9ced710",
@@ -39249,7 +39465,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "46fb0cb27db44c35bdda4518d69a8515",
@@ -39363,7 +39579,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "de7cbe92341ae2bb6853e0303ac3a0a9",
@@ -39374,9 +39590,7 @@
         0,
         512
       ],
-      "build": [
-        9
-      ],
+      "build": null,
       "pre_release": null
     },
     "distribution_version": {
@@ -39394,9 +39608,9 @@
     "package_type": "jdk",
     "archive_type": "targz",
     "download_url": "https://cdn.azul.com/zulu/bin/zulu8.98.0.111-ca-jdk8.0.512-linux_aarch32sf.tar.gz",
-    "checksum": "381f83da497193d71549a090361ed66e4e46eccbb4a0347e0a094d20470fa1df",
-    "checksum_type": "sha256",
-    "size": 114941777,
+    "checksum": null,
+    "checksum_type": null,
+    "size": -1,
     "lib_c_type": "glibc",
     "javafx_bundled": false,
     "term_of_support": "lts",
@@ -39412,9 +39626,7 @@
         0,
         512
       ],
-      "build": [
-        9
-      ],
+      "build": null,
       "pre_release": null
     },
     "distribution_version": {
@@ -39432,9 +39644,9 @@
     "package_type": "jdk",
     "archive_type": "targz",
     "download_url": "https://cdn.azul.com/zulu/bin/zulu8.98.0.111-ca-jdk8.0.512-linux_aarch32hf.tar.gz",
-    "checksum": "48e59d5ec9947bd5426533945d3efe7e6aa1130ecdb8a78acb7a790c3745efe9",
-    "checksum_type": "sha256",
-    "size": 114602826,
+    "checksum": null,
+    "checksum_type": null,
+    "size": -1,
     "lib_c_type": "glibc",
     "javafx_bundled": false,
     "term_of_support": "lts",
@@ -39477,7 +39689,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "0b2f156e93b220f5c469b6e1e258557d",

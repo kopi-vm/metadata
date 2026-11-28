@@ -1,5 +1,39 @@
 [
   {
+    "id": "3b7619c2c53bfad6d1719f2f4b824e1c",
+    "distribution": "mandrel",
+    "version": {
+      "components": [
+        25
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        25,
+        0,
+        5,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "aarch64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://github.com/graalvm/mandrel/releases/download/mandrel-25.0.5.1-Final/mandrel-java25-linux-aarch64-25.0.5.1-Final.tar.gz",
+    "checksum": "038ac5284a40b09eb7449018932279cb322c55023ed4de8f44283cbdc73cb89c",
+    "checksum_type": "sha256",
+    "size": 219879132,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": true
+  },
+  {
     "id": "5be6814d9acdaad35ec71df7e9819de3",
     "distribution": "mandrel",
     "version": {
@@ -30,7 +64,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "f4360eca360d5417328ef6e87a8d97fa",
@@ -526,6 +560,40 @@
     "latest_build_available": false
   },
   {
+    "id": "9874035a278ff43c0d59633469da2c4b",
+    "distribution": "mandrel",
+    "version": {
+      "components": [
+        21
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        23,
+        1,
+        13,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "aarch64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://github.com/graalvm/mandrel/releases/download/mandrel-23.1.13.1-Final/mandrel-java21-linux-aarch64-23.1.13.1-Final.tar.gz",
+    "checksum": "aed31f0cbb60d25f93548a688358b1ccd0b6596a058a6c55429c54a73f3bbbf2",
+    "checksum_type": "sha256",
+    "size": 259815864,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": true
+  },
+  {
     "id": "c0af7768c06e074e4ce22f5c7605f1d8",
     "distribution": "mandrel",
     "version": {
@@ -556,7 +624,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "c7bd3f4044bda21c170cd78acf486a52",

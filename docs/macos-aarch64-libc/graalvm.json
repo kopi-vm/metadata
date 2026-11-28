@@ -1,5 +1,42 @@
 [
   {
+    "id": "6f5a0012c649f848dd8d60ebafa1a715",
+    "distribution": "graalvm",
+    "version": {
+      "components": [
+        25,
+        0,
+        5,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        25,
+        6,
+        5,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "aarch64",
+    "operating_system": "macos",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://gds.oracle.com/api/20220101/artifacts/41457729E5B44008A91356910F8219E6/content",
+    "checksum": "5c0182f80bff02da9266a9928606e65ea2ac53a8cdb195fb3680972378e4e192",
+    "checksum_type": "sha256",
+    "size": 352858128,
+    "lib_c_type": "libc",
+    "javafx_bundled": false,
+    "term_of_support": "sts",
+    "release_status": "ga",
+    "latest_build_available": true
+  },
+  {
     "id": "95342583163b6c2b2a693a45aa1f04e1",
     "distribution": "graalvm",
     "version": {
@@ -34,7 +71,7 @@
     "javafx_bundled": false,
     "term_of_support": "sts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "86fadda6892abe63ee2f74c73dd185a9",
@@ -253,7 +290,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "11b0d94fa21f1eab10a4451c13aacc01",

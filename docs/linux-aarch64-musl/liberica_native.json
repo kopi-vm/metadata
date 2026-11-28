@@ -1,5 +1,44 @@
 [
   {
+    "id": "60cbf7b198d69a202d89213fb18061af",
+    "distribution": "liberica_native",
+    "version": {
+      "components": [
+        25,
+        0,
+        5,
+        1
+      ],
+      "build": [
+        6
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        25,
+        0,
+        5,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "aarch64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://github.com/bell-sw/LibericaNIK/releases/download/25.0.5.1+1-25.0.5.1+6/bellsoft-liberica-vm-openjdk25.0.5.1+6-25.0.5.1+1-linux-aarch64-musl.tar.gz",
+    "checksum": "1f480a4e0c4f43cd823351bedb912ac34854f304",
+    "checksum_type": "sha1",
+    "size": 321726518,
+    "lib_c_type": "musl",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": true
+  },
+  {
     "id": "3aca08d91f3d997fb79a69545242d5f7",
     "distribution": "liberica_native",
     "version": {
@@ -36,7 +75,7 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
   },
   {
     "id": "bb1cce08def715a741b45b4d9d538277",
@@ -730,6 +769,45 @@
     "latest_build_available": false
   },
   {
+    "id": "3969b0909162a762f4927f920ef14bfe",
+    "distribution": "liberica_native",
+    "version": {
+      "components": [
+        21,
+        0,
+        13,
+        1
+      ],
+      "build": [
+        6
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        23,
+        1,
+        13,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "aarch64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://github.com/bell-sw/LibericaNIK/releases/download/23.1.13.1+1-21.0.13.1+6/bellsoft-liberica-vm-openjdk21.0.13.1+6-23.1.13.1+1-linux-aarch64-musl.tar.gz",
+    "checksum": "6cc53692ce60c204b697602642a451f02c3addf5",
+    "checksum_type": "sha1",
+    "size": 308023675,
+    "lib_c_type": "musl",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": true
+  },
+  {
     "id": "b0bc95d1bf00ba8e77431714ed60bf39",
     "distribution": "liberica_native",
     "version": {
@@ -1393,6 +1471,45 @@
     "term_of_support": "lts",
     "release_status": "ga",
     "latest_build_available": false
+  },
+  {
+    "id": "03a4f9bccb537062c2a9ccbbd2727c4d",
+    "distribution": "liberica_native",
+    "version": {
+      "components": [
+        17,
+        0,
+        21,
+        1
+      ],
+      "build": [
+        6
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        23,
+        0,
+        14,
+        1
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "aarch64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://github.com/bell-sw/LibericaNIK/releases/download/23.0.14.1+1-17.0.21.1+6/bellsoft-liberica-vm-openjdk17.0.21.1+6-23.0.14.1+1-linux-aarch64-musl.tar.gz",
+    "checksum": "18e48f77bcdcb933be660c7b9a59d8129fee0b71",
+    "checksum_type": "sha1",
+    "size": 293463729,
+    "lib_c_type": "musl",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": true
   },
   {
     "id": "7aba41445468d3429fb2ca3e6e1c9af6",
