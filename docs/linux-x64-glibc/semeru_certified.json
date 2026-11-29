@@ -1,5 +1,83 @@
 [
   {
+    "id": "35b975cf49e9a93bc4a64f2b5e9365d5",
+    "distribution": "semeru_certified",
+    "version": {
+      "components": [
+        25,
+        0,
+        5
+      ],
+      "build": [
+        1
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        25,
+        0,
+        5,
+        0,
+        3
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://github.com/ibmruntimes/semeru25-certified-binaries/releases/download/jdk-25.0.5.0/ibm-semeru-certified-jdk_x64_linux_25.0.5.0.tar.gz",
+    "checksum": "8fd22cb285e5bf50f4c60f60028f46a07bf62ffdd955b239d06258d820a6e209",
+    "checksum_type": "sha256",
+    "size": 270341435,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
+    "id": "896d09e8b63e18fb3a9b7fcd1b3c0623",
+    "distribution": "semeru_certified",
+    "version": {
+      "components": [
+        25,
+        0,
+        5
+      ],
+      "build": [
+        1
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        25,
+        0,
+        5,
+        0,
+        3
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jre",
+    "archive_type": "targz",
+    "download_url": "https://github.com/ibmruntimes/semeru25-certified-binaries/releases/download/jdk-25.0.5.0/ibm-semeru-certified-jre_x64_linux_25.0.5.0.tar.gz",
+    "checksum": "11a9d03217e56fb4148a13415aa28ba3c8bf89bee2bb20ed42cc4734f9a4d1e7",
+    "checksum_type": "sha256",
+    "size": 59812360,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
     "id": "3a40784366d59d23ffda59a6b8a874bb",
     "distribution": "semeru_certified",
     "version": {
@@ -98,6 +176,84 @@
     "checksum": null,
     "checksum_type": "sha256",
     "size": 267444956,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
+    "id": "6921340a2a24e2b193c44d9ac8f48e17",
+    "distribution": "semeru_certified",
+    "version": {
+      "components": [
+        21,
+        0,
+        13
+      ],
+      "build": [
+        1
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        21,
+        0,
+        13,
+        0,
+        3
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jre",
+    "archive_type": "targz",
+    "download_url": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.0/ibm-semeru-certified-jre_x64_linux_21.0.13.0.tar.gz",
+    "checksum": "ec9e84e6a9411c48a530988c6248a164b9472b4dfe3ac2115399314e4b8ebe37",
+    "checksum_type": "sha256",
+    "size": 60019915,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
+    "id": "881886f68d1e1992cc3f8cf1ee628f2d",
+    "distribution": "semeru_certified",
+    "version": {
+      "components": [
+        21,
+        0,
+        13
+      ],
+      "build": [
+        1
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        21,
+        0,
+        13,
+        0,
+        3
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://github.com/ibmruntimes/semeru21-certified-binaries/releases/download/jdk-21.0.13.0/ibm-semeru-certified-jdk_x64_linux_21.0.13.0.tar.gz",
+    "checksum": "b0045ea65b3b95197e8fd9a70a52383ffcb7f7d5c4cf8c9267896f8fd97120d2",
+    "checksum_type": "sha256",
+    "size": 263428332,
     "lib_c_type": "glibc",
     "javafx_bundled": false,
     "term_of_support": "lts",
@@ -651,7 +807,46 @@
     "javafx_bundled": false,
     "term_of_support": "lts",
     "release_status": "ga",
-    "latest_build_available": true
+    "latest_build_available": false
+  },
+  {
+    "id": "d214cbbe665349e56cda1f9916f56f96",
+    "distribution": "semeru_certified",
+    "version": {
+      "components": [
+        17,
+        0,
+        21
+      ],
+      "build": [
+        1
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        17,
+        0,
+        21,
+        0,
+        3
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jre",
+    "archive_type": "targz",
+    "download_url": "https://github.com/ibmruntimes/semeru17-certified-binaries/releases/download/jdk-17.0.21.0/ibm-semeru-certified-jre_x64_linux_17.0.21.0.tar.gz",
+    "checksum": "2b1cdfd68b2bba0b01dade6c0697f0617bb2495d112c4777065373d1f9ec74fa",
+    "checksum_type": "sha256",
+    "size": 55490127,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
   },
   {
     "id": "5af9e2c12bbf033551e7051a9fe7fe15",
@@ -1650,6 +1845,80 @@
     "checksum": "9a4bf0d61fb3063fd4d1e73d4e1980d4de8f7a76a6047f747c6233b07357a52d",
     "checksum_type": "sha256",
     "size": 227924167,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
+    "id": "3d3a280ff5aaa2cca87a0b9e5268c1ec",
+    "distribution": "semeru_certified",
+    "version": {
+      "components": [
+        11,
+        0,
+        33
+      ],
+      "build": [
+        10
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        11,
+        0,
+        33
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jre",
+    "archive_type": "targz",
+    "download_url": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.0/ibm-semeru-certified-jre_x64_linux_11.0.33.0.tar.gz",
+    "checksum": "70654512c9fd312944dd7dbf56a6cd587f58af9b42833a26952692f28826eeeb",
+    "checksum_type": "sha256",
+    "size": 55445098,
+    "lib_c_type": "glibc",
+    "javafx_bundled": false,
+    "term_of_support": "lts",
+    "release_status": "ga",
+    "latest_build_available": false
+  },
+  {
+    "id": "cd6b8c89e3256f65993246944e221e64",
+    "distribution": "semeru_certified",
+    "version": {
+      "components": [
+        11,
+        0,
+        33
+      ],
+      "build": [
+        10
+      ],
+      "pre_release": null
+    },
+    "distribution_version": {
+      "components": [
+        11,
+        0,
+        33
+      ],
+      "build": null,
+      "pre_release": null
+    },
+    "architecture": "x64",
+    "operating_system": "linux",
+    "package_type": "jdk",
+    "archive_type": "targz",
+    "download_url": "https://github.com/ibmruntimes/semeru11-certified-binaries/releases/download/jdk-11.0.33.0/ibm-semeru-certified-jdk_x64_linux_11.0.33.0.tar.gz",
+    "checksum": "38ca80e33bd86ab2b961c342aed818206a7cbea26221e9b16d508214a58989c2",
+    "checksum_type": "sha256",
+    "size": 236569120,
     "lib_c_type": "glibc",
     "javafx_bundled": false,
     "term_of_support": "lts",
